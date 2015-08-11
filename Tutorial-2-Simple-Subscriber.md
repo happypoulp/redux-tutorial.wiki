@@ -17,4 +17,4 @@ So far here is the flow of our application
 
 > ActionCreator -> Action ... Subscriber
 
-Next: [Tutorial 3 About State and Meet Redux](tutorial-3-about-state-and-meet-redux)
+Next: [Tutorial 3 About State and Meet Redux](Tutorial-3-About-State-and-Meet-Redux)
