@@ -60,4 +60,4 @@ See how we avoid to have store A being directly linked to store B? Each store ca
 
 Just as we started our use case above from an action, let's start our tutorial with actions and action creators.
 
-Next: [Tutorial 1 Simple Action Creator](Tutorial-1---simple-action-creator)
+Next: [Tutorial 1 Simple Action Creator](Tutorial-1-Simple-Action-Creator)
