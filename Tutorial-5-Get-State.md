@@ -80,7 +80,7 @@ You've probably noticed that since we've used the default parameter on state par
 
 Let's now recall that a reducer is only called in response to an action dispatched and let's fake a state modification in response to an action type 'SAY_SOMETHING'
 
-``
+```
 var reducer_3 = function (state = {}, action) {
     console.log('reducer_3 was called with state', state, 'and action', action)
 
