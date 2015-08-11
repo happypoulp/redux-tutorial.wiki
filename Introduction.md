@@ -59,3 +59,5 @@ See how we avoid to have store A being directly linked to store B? Each store ca
 > action -> store -> view -> action -> store -> view -> action -> ...
 
 Just as we started our use case above from an action, let's start our tutorial with actions and action creators.
+
+Next: [Next](Tutorial-1---simple-action-creator)
