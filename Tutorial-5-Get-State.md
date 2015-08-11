@@ -63,6 +63,7 @@ var reducer_2 = function (state = {}, action) {
 
 var store_2 = createStore(reducer_2)
 ```
+
 ```
 Output: reducer_2 was called with state {} and action { type: '@@redux/INIT' }
 ```
@@ -70,6 +71,7 @@ Output: reducer_2 was called with state {} and action { type: '@@redux/INIT' }
 ```
 console.log('store_2 state after initialization:', store_2.getState())
 ```
+
 ```
 Output: Redux state after initialization: {}
 ```
@@ -95,6 +97,7 @@ var reducer_3 = function (state = {}, action) {
 
 var store_3 = createStore(reducer_3)
 ```
+
 ```
 Output: reducer_3 was called with state {} and action { type: '@@redux/INIT' }
 ```
