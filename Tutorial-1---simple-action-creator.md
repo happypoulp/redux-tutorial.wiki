@@ -1,5 +1,3 @@
-# Tutorial 1 - simple-action-creator.js
-
 We started to talk a little about actions in the introduction but what exactly are those "action creators" and how are they linked to "actions"?
 
 It's actually so simple that few lines of code can explain it all!
