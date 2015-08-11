@@ -38,3 +38,5 @@ So far here is the flow of our application:
 Read more about actions and action creators here:
 
 http://gaearon.github.io/redux/docs/recipes/ReducingBoilerplate.html
+
+Next: [Tutorial 2 Simple Subscriber](tutorial-2-simple-subscriber)
