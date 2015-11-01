@@ -4,7 +4,7 @@ It's actually so simple that few lines of code can explain it all!
 
 The action creator is just a function...
 
-```
+```javascript
 var actionCreator = function() {
     // ...that creates an action (yeah the name action creator is pretty obvious now) and returns it
     return {
@@ -21,7 +21,7 @@ We'll also see later that the action creator can actually return something else 
 
 We can call this action creator and get an action as expected:
 
-```
+```javascript
 console.log(actionCreator())
 
 Output: { type: 'AN_ACTION' }
