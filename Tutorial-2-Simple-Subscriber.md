@@ -9,7 +9,7 @@ var mySubscriber = function() {
 
 Simple isn't it? It's still not registered anywhere but soon it will be. And when called, it will do what it was designed for (here just a `console.log()`).
 
-```javascaript
+```javascript
 mySubscriber()
 ```
 
