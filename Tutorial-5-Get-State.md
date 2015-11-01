@@ -1,6 +1,6 @@
 How do we retrieve the state from our Redux instance?
 
-```
+```javascript
 import { createStore } from 'redux'
 
 var reducer_0 = function (state, action) {
@@ -16,7 +16,7 @@ Output: reducer_0 was called with state undefined and action { type: '@@redux/IN
 
 To get the state that Redux is holding for us, you call `getState`
 
-```
+```javascript
 console.log('store_0 state after initialization:', store_0.getState())
 ```
 ```
@@ -27,7 +27,7 @@ So the state of our application is still undefined after the initialization? Wel
 
 Let's try to send an initial state of our application if the state given to reducer is undefined:
 
-```
+```javascript
 var reducer_1 = function (state, action) {
     console.log('reducer_1 was called with state', state, 'and action', action)
     if (typeof state === 'undefined') {
@@ -43,7 +43,7 @@ var store_1 = createStore(reducer_1)
 Output: reducer_1 was called with state undefined and action { type: '@@redux/INIT' }
 ```
 
-```
+```javascript
 console.log('store_1 state after initialization:', store_1.getState())
 ```
 ```
@@ -54,7 +54,7 @@ As expected, the state returned by Redux after initialization is now `{}`
 
 There is however a much cleaner way to implement this pattern thanks to ES6:
 
-```
+```javascript
 var reducer_2 = function (state = {}, action) {
     console.log('reducer_2 was called with state', state, 'and action', action)
 
@@ -68,7 +68,7 @@ var store_2 = createStore(reducer_2)
 Output: reducer_2 was called with state {} and action { type: '@@redux/INIT' }
 ```
 
-```
+```javascript
 console.log('store_2 state after initialization:', store_2.getState())
 ```
 
@@ -80,7 +80,7 @@ You've probably noticed that since we've used the default parameter on state par
 
 Let's now recall that a reducer is only called in response to an action dispatched and let's fake a state modification in response to an action type 'SAY_SOMETHING'
 
-```
+```javascript
 var reducer_3 = function (state = {}, action) {
     console.log('reducer_3 was called with state', state, 'and action', action)
 
@@ -102,7 +102,7 @@ var store_3 = createStore(reducer_3)
 Output: reducer_3 was called with state {} and action { type: '@@redux/INIT' }
 ```
 
-```
+```javascript
 console.log('redux state after initialization:', store_3.getState())
 ```
 ```
