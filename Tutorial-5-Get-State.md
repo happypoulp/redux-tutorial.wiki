@@ -23,7 +23,10 @@ console.log('store_0 state after initialization:', store_0.getState())
 Output: Redux state after initialization: undefined
 ```
 
-So the state of our application is still undefined after the initialization? Well of course it is, our reducer is not doing anything... Remember how we described the expected behavior of reducer in "about-state-and-meet-redux"? "A reducer is just a function that receives the current state of your application, the action, and returns a new state modified (or reduced as they call it)". Our reducer is not returning anything right now so the state of our application is what reducer() returns, hence "undefined".
+So the state of our application is still undefined after the initialization? Well of course it is, our reducer is not doing anything... Remember how we described the expected behavior of reducer in ["about-state-and-meet-redux"](Tutorial-3-About-State-and-Meet-Redux)?
+>"A reducer is just a function that receives the current state of your application, the action, and returns a new state modified (or reduced as they call it)".
+
+Our reducer is not returning anything right now so the state of our application is what reducer() returns, hence "undefined".
 
 Let's try to send an initial state of our application if the state given to reducer is undefined:
 
