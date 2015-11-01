@@ -28,7 +28,7 @@ Redux tie all this up together for you. To sum up, Redux will provide you:
 
 The Redux instance is called a store and can be created like this:
 
-```
+```javascript
 import { createStore } from 'redux'
 var store = createStore()
 ```
@@ -40,7 +40,7 @@ Error: Invariant Violation: Expected the reducer to be a function.
 
 That's because createStore expect at least a function that will allow him to reduce your state. Let's try again
 
-```
+```javascript
 import { createStore } from 'redux'
 var store = createStore(() => {})
 ```
