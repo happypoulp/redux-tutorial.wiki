@@ -95,4 +95,4 @@ Again you'll notice that our action creator is not returning an action, it is re
 So there is a high chance that our reducers won't know what to do with it. But you never know, so let's 
 try it out and find out what happens...
 
-NEXT:[Tutorial 8 Dispatch Async Action-2](Tutorial 8 Dispatch Async Action-2)
+NEXT:[Tutorial 9 Dispatch Async Action-2](Tutorial-9-Dispatch-Async-Action-2)
