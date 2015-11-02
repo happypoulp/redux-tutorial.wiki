@@ -79,7 +79,7 @@ quite the solution we're looking for.
 Here's the trick: instead of returning an action, we'll return a function. And this function will be the
 one to dispatch the action when it seems appropriate to do so. But if we want our function to be able to
 dispatch the action it should be given the dispatch function. Then, this should look like this:
-```javascaript
+```javascript
 var asyncSayActionCreator_1 = function (message) {
     return function (dispatch) {
         setTimeout(function () {
