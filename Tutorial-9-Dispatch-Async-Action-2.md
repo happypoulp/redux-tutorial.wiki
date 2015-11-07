@@ -49,4 +49,4 @@ tip: "`Use custom middleware for async actions.`". It looks like we're on the ri
 Just to reassure you, our action creator `asyncSayActionCreator_1` is well-written and will work as expected
 as soon as we've figured out what middleware is and how to use it.
 
-NEXT: [Tutorial 10 - Middleware](tutorial-10-middleware)
+NEXT: [Tutorial 10 - Middleware](U-Order-Hack:-Tutorial-10-Middleware)
