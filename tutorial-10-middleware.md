@@ -172,6 +172,7 @@ See http://gaearon.github.io/redux/docs/introduction/Ecosystem.html, section Mid
 see other middleware examples.
 
 Let's sum up what we've learned so far:
+
 1. We know how to write actions and action creators
 1. We know how to dispatch our actions
 1. We know how to handle custom actions like asynchronous actions thanks to middlewares
